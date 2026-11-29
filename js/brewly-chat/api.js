@@ -41,7 +41,8 @@ export async function sendMessage({ apiBase, conversationId, question }) {
   try {
     const response = await fetch(`${apiBase}/api/public/brewly/chat`, {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      // Skips ngrok's browser warning page on the free plan. Ignored by other hosts.
+      headers: { "Content-Type": "application/json", "ngrok-skip-browser-warning": "true" },
       body: JSON.stringify({ conversationId, question }),
       credentials: "omit",
       signal: controller.signal,
@@ -108,7 +109,11 @@ export async function streamMessage({ apiBase, conversationId, question, onToken
     try {
       response = await fetch(`${apiBase}/api/public/brewly/chat/stream`, {
         method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "text/event-stream" },
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "text/event-stream",
+          "ngrok-skip-browser-warning": "true",
+        },
         body: JSON.stringify({ conversationId, question }),
         credentials: "omit",
         signal: controller.signal,

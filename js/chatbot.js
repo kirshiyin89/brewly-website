@@ -18,6 +18,9 @@
   // on the script tag (or change this default back).
   var DEFAULT_API_BASE = "https://symptom-eggbeater-projector.ngrok-free.dev";
 
+  var DEFAULT_API_BASE = "https://spring-ai-rag-demo-production.up.railway.app";
+
+
   // document.currentScript is only set while this script runs, so read it now.
   var script = document.currentScript;
   if (!script) {

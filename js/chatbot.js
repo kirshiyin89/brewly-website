@@ -16,7 +16,7 @@
 
   // Demo backend on ngrok. For local development, set data-api-base="http://localhost:7860"
   // on the script tag (or change this default back).
-  var DEFAULT_API_BASE = "https://symptom-eggbeater-projector.ngrok-free.dev";
+ // var DEFAULT_API_BASE = "https://symptom-eggbeater-projector.ngrok-free.dev";
 
   var DEFAULT_API_BASE = "https://spring-ai-rag-demo-production.up.railway.app";
 
